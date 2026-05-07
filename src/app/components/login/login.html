@@ -1,0 +1,46 @@
+<div class="login-container">
+
+    <div class="login-card">
+
+        <div class="text-center mb-4">
+
+            <h1 class="text-warning fw-bold">
+
+                PetShop
+
+            </h1>
+
+            <p class="text-muted">
+
+                Login to continue
+
+            </p>
+
+        </div>
+
+        <input
+            type="email"
+            class="form-control mb-3"
+            placeholder="Email"
+            [(ngModel)]="email"
+        >
+
+        <input
+            type="password"
+            class="form-control mb-4"
+            placeholder="Password"
+            [(ngModel)]="password"
+        >
+
+        <button
+            class="btn btn-warning w-100"
+            (click)="login()"
+        >
+
+            Iniciar Sesión
+
+        </button>
+
+    </div>
+
+</div>

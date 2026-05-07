@@ -1,0 +1,71 @@
+.login-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1200&auto=format&fit=crop');
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.login-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:30px;
+
+    box-shadow:0px 10px 30px rgba(0,0,0,0.4);
+
+    animation:fadeIn 0.5s ease;
+
+}
+
+.form-control{
+
+    height:50px;
+
+    border-radius:15px;
+
+}
+
+.btn-warning{
+
+    height:50px;
+
+    border-radius:15px;
+
+    font-weight:bold;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0px);
+
+    }
+
+}
